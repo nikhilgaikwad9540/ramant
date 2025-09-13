@@ -10,6 +10,10 @@ export default {
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
+        cyan: {
+          400: "#22d3ee",
+          500: "#06b6d4",
+        },
       },
     },
   },
